@@ -1,0 +1,9 @@
+# drop Student if table already existed 
+
+use Student;
+Create table Student(name varchar(25),class varchar(25),section varchar(25),marks int);
+Insert Into Student Values('Deep','Data science',"A",98);
+Insert Into Student Values('Krish','Data science',"C",70);
+Insert Into Student Values('Mukesh','Data science',"B",81);
+
+select * from Student
